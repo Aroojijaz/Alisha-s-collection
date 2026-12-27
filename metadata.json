@@ -1,0 +1,6 @@
+{
+  "name": "Alisha's Collection",
+  "description": "Luxury UAE fashion, accessories, fine jewellery, watches, handbags, heels, and signature fragrances boutique with WhatsApp ordering and admin catalogue review.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

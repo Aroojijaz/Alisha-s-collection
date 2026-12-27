@@ -1,0 +1,265 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Global safety net — default deny all paths
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // ------------------------------------------------------------------
+    // Reusable Hardened Helpers
+    // ------------------------------------------------------------------
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerified() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isOwner(uid) {
+      return isSignedIn() && request.auth.uid == uid;
+    }
+
+    function isOwnerAdminEmail() {
+      return isVerified() && (
+        request.auth.token.email == 'aroojijazofficial@gmail.com'
+        || request.auth.token.email == 'revivestudio.uae@gmail.com'
+      );
+    }
+
+    function isAdmin() {
+      return isOwnerAdminEmail() || (isVerified() && exists(/databases/$(database)/documents/admins/$(request.auth.uid)));
+    }
+
+    function isValidOptionalString(data, field, maxLen) {
+      return !(field in data) || data[field] == null || (data[field] is string && data[field].size() <= maxLen);
+    }
+
+    function isValidOptionalNumber(data, field) {
+      return !(field in data) || data[field] == null || (data[field] is number && data[field] >= 0 && data[field] <= 10000000);
+    }
+
+    function isValidOptionalInt(data, field) {
+      return !(field in data) || data[field] == null || (data[field] is int && data[field] >= 0 && data[field] <= 1000000);
+    }
+
+    function isValidImagesList(images) {
+      return images is list
+        && images.size() <= 10
+        && (images.size() == 0 || (images[0] is string && images[0].size() <= 600));
+    }
+
+    // ------------------------------------------------------------------
+    // Entity Validation Blueprints
+    // ------------------------------------------------------------------
+    function isValidCategory(data) {
+      return data.keys().hasAll(['id', 'name', 'slug', 'sortOrder', 'isReviewBucket', 'updatedAt'])
+        && data.keys().hasOnly(['id', 'name', 'slug', 'description', 'coverImage', 'sortOrder', 'isReviewBucket', 'updatedAt'])
+        && isValidId(data.id)
+        && data.name is string && data.name.size() >= 1 && data.name.size() <= 80
+        && data.slug is string && data.slug.size() >= 1 && data.slug.size() <= 64 && data.slug.matches('^[a-z0-9\\-]+$')
+        && isValidOptionalString(data, 'description', 400)
+        && isValidOptionalString(data, 'coverImage', 500)
+        && data.sortOrder is int && data.sortOrder >= 0 && data.sortOrder <= 999
+        && data.isReviewBucket is bool
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidProduct(data) {
+      return data.keys().hasAll([
+          'id', 'sku', 'name', 'categoryId', 'images',
+          'availability', 'status', 'featured', 'isNewArrival', 'isPopular',
+          'needsReview', 'createdAt', 'updatedAt', 'createdBy'
+        ])
+        && data.keys().hasOnly([
+          'id', 'sku', 'name', 'categoryId', 'images',
+          'description', 'priceAed', 'stockQuantity', 'availability', 'status',
+          'featured', 'isNewArrival', 'isPopular', 'collectionTag', 'notes',
+          'sourcePage', 'needsReview', 'createdAt', 'updatedAt', 'createdBy'
+        ])
+        && isValidId(data.id)
+        && data.sku is string && data.sku.size() >= 1 && data.sku.size() <= 48 && data.sku.matches('^[A-Z0-9_\\-]+$')
+        && data.name is string && data.name.size() >= 1 && data.name.size() <= 140
+        && isValidId(data.categoryId)
+        && isValidImagesList(data.images)
+        && isValidOptionalString(data, 'description', 2000)
+        && isValidOptionalNumber(data, 'priceAed')
+        && isValidOptionalInt(data, 'stockQuantity')
+        && data.availability in ['in_stock', 'low_stock', 'out_of_stock', 'pending_review']
+        && data.status in ['draft', 'published', 'archived']
+        && data.featured is bool
+        && data.isNewArrival is bool
+        && data.isPopular is bool
+        && isValidOptionalString(data, 'collectionTag', 80)
+        && isValidOptionalString(data, 'notes', 1000)
+        && isValidOptionalInt(data, 'sourcePage')
+        && data.needsReview is bool
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp
+        && data.createdBy is string && data.createdBy.size() >= 1 && data.createdBy.size() <= 128
+        && (
+          data.status != 'published'
+          || (('priceAed' in data) && data.priceAed is number && data.priceAed > 0)
+        );
+    }
+
+    function isValidAdminProfile(data) {
+      return data.keys().hasAll(['uid', 'email', 'role', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly(['uid', 'email', 'displayName', 'role', 'createdAt', 'updatedAt'])
+        && isValidId(data.uid)
+        && data.email is string && data.email.size() >= 3 && data.email.size() <= 254
+        && isValidOptionalString(data, 'displayName', 120)
+        && data.role in ['owner', 'admin']
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidImportHistory(data) {
+      return data.keys().hasAll([
+          'id', 'fileName', 'totalRows', 'createdCount', 'updatedCount',
+          'skippedCount', 'errorCount', 'importedBy', 'importedAt'
+        ])
+        && data.keys().hasOnly([
+          'id', 'fileName', 'totalRows', 'createdCount', 'updatedCount',
+          'skippedCount', 'errorCount', 'importedBy', 'importedAt'
+        ])
+        && isValidId(data.id)
+        && data.fileName is string && data.fileName.size() >= 1 && data.fileName.size() <= 200
+        && data.totalRows is int && data.totalRows >= 0 && data.totalRows <= 50000
+        && data.createdCount is int && data.createdCount >= 0 && data.createdCount <= 50000
+        && data.updatedCount is int && data.updatedCount >= 0 && data.updatedCount <= 50000
+        && data.skippedCount is int && data.skippedCount >= 0 && data.skippedCount <= 50000
+        && data.errorCount is int && data.errorCount >= 0 && data.errorCount <= 50000
+        && data.importedBy is string && data.importedBy.size() >= 1 && data.importedBy.size() <= 128
+        && data.importedAt is timestamp;
+    }
+
+    function isValidStoreSettings(data) {
+      return data.keys().hasAll([
+          'heroVideoUrl', 'heroPosterUrl', 'heroTitle', 'heroSubtitle',
+          'whatsappNumber', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'heroVideoUrl', 'heroPosterUrl', 'heroTitle', 'heroSubtitle',
+          'whatsappNumber', 'updatedAt'
+        ])
+        && data.heroVideoUrl is string && data.heroVideoUrl.size() <= 500
+        && data.heroPosterUrl is string && data.heroPosterUrl.size() <= 500
+        && data.heroTitle is string && data.heroTitle.size() >= 1 && data.heroTitle.size() <= 80
+        && data.heroSubtitle is string && data.heroSubtitle.size() >= 1 && data.heroSubtitle.size() <= 160
+        && data.whatsappNumber is string && data.whatsappNumber.matches('^\\+[0-9]{8,15}$')
+        && data.updatedAt is timestamp;
+    }
+
+    // ------------------------------------------------------------------
+    // Collections
+    // ------------------------------------------------------------------
+
+    // Categories: public catalogue navigation, admin-managed writes
+    match /categories/{categoryId} {
+      allow get: if isValidId(categoryId);
+      allow list: if true;
+      allow create: if isSignedIn() && isValidId(categoryId) && isValidCategory(incoming())
+        && incoming().id == categoryId
+        && incoming().updatedAt == request.time
+        && isAdmin();
+      allow update: if isSignedIn() && isValidId(categoryId) && isValidCategory(incoming())
+        && incoming().id == existing().id
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly(['name', 'slug', 'description', 'coverImage', 'sortOrder', 'isReviewBucket', 'updatedAt'])
+        && isAdmin();
+      allow delete: if isSignedIn() && isValidId(categoryId) && isAdmin();
+    }
+
+    // Products: public sees ONLY published items with positive AED price; admins manage all
+    match /products/{productId} {
+      allow get: if isValidId(productId) && (
+        (existing().status == 'published' && ('priceAed' in existing()) && existing().priceAed is number && existing().priceAed > 0)
+        || isAdmin()
+      );
+      allow list: if (resource.data.status == 'published') || isAdmin();
+      allow create: if isSignedIn() && isValidId(productId) && isValidProduct(incoming())
+        && incoming().id == productId
+        && incoming().createdBy == request.auth.uid
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time
+        && isAdmin();
+      allow update: if isSignedIn() && isValidId(productId) && isValidProduct(incoming())
+        && incoming().id == existing().id
+        && incoming().createdBy == existing().createdBy
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'sku', 'name', 'categoryId', 'images', 'description', 'priceAed',
+          'stockQuantity', 'availability', 'status', 'featured', 'isNewArrival',
+          'isPopular', 'collectionTag', 'notes', 'sourcePage', 'needsReview', 'updatedAt'
+        ])
+        && isAdmin();
+      allow delete: if isSignedIn() && isValidId(productId) && isAdmin();
+    }
+
+    // Admin profiles: strictly isolated, no public access
+    match /admins/{adminId} {
+      allow get: if isValidId(adminId) && (isOwner(adminId) || isAdmin());
+      allow list: if isAdmin();
+      allow create: if isSignedIn() && isValidId(adminId) && isValidAdminProfile(incoming())
+        && incoming().uid == adminId
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time
+        && isOwnerAdminEmail();
+      allow update: if isSignedIn() && isValidId(adminId) && isValidAdminProfile(incoming())
+        && incoming().uid == existing().uid
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly(['displayName', 'email', 'role', 'updatedAt'])
+        && isOwnerAdminEmail();
+      allow delete: if isSignedIn() && isValidId(adminId) && isOwnerAdminEmail() && adminId != request.auth.uid;
+    }
+
+    // Import history: admin-only audit records
+    match /importHistory/{importId} {
+      allow get: if isValidId(importId) && isAdmin();
+      allow list: if isAdmin();
+      allow create: if isSignedIn() && isValidId(importId) && isValidImportHistory(incoming())
+        && incoming().id == importId
+        && incoming().importedBy == request.auth.uid
+        && incoming().importedAt == request.time
+        && isAdmin();
+      allow update: if false;
+      allow delete: if isSignedIn() && isValidId(importId) && isAdmin();
+    }
+
+    // Storefront settings: public read for hero video & WhatsApp contact, admin write
+    match /settings/{settingId} {
+      allow get: if isValidId(settingId) && (settingId == 'storefront' || isAdmin());
+      allow list: if isAdmin();
+      allow create: if isSignedIn() && isValidId(settingId) && isValidStoreSettings(incoming())
+        && settingId == 'storefront'
+        && incoming().updatedAt == request.time
+        && isAdmin();
+      allow update: if isSignedIn() && isValidId(settingId) && isValidStoreSettings(incoming())
+        && settingId == 'storefront'
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'heroVideoUrl', 'heroPosterUrl', 'heroTitle', 'heroSubtitle', 'whatsappNumber', 'updatedAt'
+        ])
+        && isAdmin();
+      allow delete: if false;
+    }
+  }
+}

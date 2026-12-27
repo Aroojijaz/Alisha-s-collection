@@ -1,0 +1,1152 @@
+[
+  {
+    "index": 1,
+    "page": 1,
+    "xobj": "IM14",
+    "file": "ac-temp-001.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 29275,
+    "duplicateOf": null
+  },
+  {
+    "index": 2,
+    "page": 2,
+    "xobj": "IM17",
+    "file": "ac-temp-002.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 25146,
+    "duplicateOf": null
+  },
+  {
+    "index": 3,
+    "page": 2,
+    "xobj": "IM18",
+    "file": "ac-temp-003.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 31470,
+    "duplicateOf": null
+  },
+  {
+    "index": 4,
+    "page": 3,
+    "xobj": "IM21",
+    "file": "ac-temp-004.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 30457,
+    "duplicateOf": null
+  },
+  {
+    "index": 5,
+    "page": 3,
+    "xobj": "IM22",
+    "file": "ac-temp-005.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 28165,
+    "duplicateOf": null
+  },
+  {
+    "index": 6,
+    "page": 4,
+    "xobj": "IM25",
+    "file": "ac-temp-006.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 27785,
+    "duplicateOf": null
+  },
+  {
+    "index": 7,
+    "page": 4,
+    "xobj": "IM26",
+    "file": "ac-temp-007.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 29494,
+    "duplicateOf": null
+  },
+  {
+    "index": 8,
+    "page": 5,
+    "xobj": "IM29",
+    "file": "ac-temp-008.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 28927,
+    "duplicateOf": null
+  },
+  {
+    "index": 9,
+    "page": 5,
+    "xobj": "IM30",
+    "file": "ac-temp-009.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 24391,
+    "duplicateOf": null
+  },
+  {
+    "index": 10,
+    "page": 6,
+    "xobj": "IM33",
+    "file": "ac-temp-010.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 23967,
+    "duplicateOf": null
+  },
+  {
+    "index": 11,
+    "page": 6,
+    "xobj": "IM34",
+    "file": "ac-temp-011.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 28701,
+    "duplicateOf": null
+  },
+  {
+    "index": 12,
+    "page": 7,
+    "xobj": "IM37",
+    "file": "ac-temp-012.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 24315,
+    "duplicateOf": null
+  },
+  {
+    "index": 13,
+    "page": 7,
+    "xobj": "IM38",
+    "file": "ac-temp-013.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 28307,
+    "duplicateOf": null
+  },
+  {
+    "index": 14,
+    "page": 8,
+    "xobj": "IM41",
+    "file": "ac-temp-014.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 34251,
+    "duplicateOf": null
+  },
+  {
+    "index": 15,
+    "page": 8,
+    "xobj": "IM42",
+    "file": "ac-temp-015.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 26258,
+    "duplicateOf": null
+  },
+  {
+    "index": 16,
+    "page": 9,
+    "xobj": "IM45",
+    "file": "ac-temp-016.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 26045,
+    "duplicateOf": null
+  },
+  {
+    "index": 17,
+    "page": 9,
+    "xobj": "IM46",
+    "file": "ac-temp-017.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 27334,
+    "duplicateOf": null
+  },
+  {
+    "index": 18,
+    "page": 10,
+    "xobj": "IM49",
+    "file": "ac-temp-018.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 29557,
+    "duplicateOf": null
+  },
+  {
+    "index": 19,
+    "page": 10,
+    "xobj": "IM50",
+    "file": "ac-temp-019.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 32569,
+    "duplicateOf": null
+  },
+  {
+    "index": 20,
+    "page": 11,
+    "xobj": "IM53",
+    "file": "ac-temp-020.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 30285,
+    "duplicateOf": null
+  },
+  {
+    "index": 21,
+    "page": 11,
+    "xobj": "IM54",
+    "file": "ac-temp-021.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 29750,
+    "duplicateOf": null
+  },
+  {
+    "index": 22,
+    "page": 12,
+    "xobj": "IM57",
+    "file": "ac-temp-022.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 29887,
+    "duplicateOf": null
+  },
+  {
+    "index": 23,
+    "page": 12,
+    "xobj": "IM58",
+    "file": "ac-temp-023.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 29255,
+    "duplicateOf": null
+  },
+  {
+    "index": 24,
+    "page": 13,
+    "xobj": "IM61",
+    "file": "ac-temp-024.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 31591,
+    "duplicateOf": null
+  },
+  {
+    "index": 25,
+    "page": 13,
+    "xobj": "IM62",
+    "file": "ac-temp-025.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 29832,
+    "duplicateOf": null
+  },
+  {
+    "index": 26,
+    "page": 14,
+    "xobj": "IM65",
+    "file": "ac-temp-026.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 27650,
+    "duplicateOf": null
+  },
+  {
+    "index": 27,
+    "page": 14,
+    "xobj": "IM66",
+    "file": "ac-temp-027.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 33765,
+    "duplicateOf": null
+  },
+  {
+    "index": 28,
+    "page": 15,
+    "xobj": "IM69",
+    "file": "ac-temp-028.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 32676,
+    "duplicateOf": null
+  },
+  {
+    "index": 29,
+    "page": 15,
+    "xobj": "IM75",
+    "file": "ac-temp-029.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 38727,
+    "duplicateOf": null
+  },
+  {
+    "index": 30,
+    "page": 16,
+    "xobj": "IM78",
+    "file": "ac-temp-030.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 34724,
+    "duplicateOf": null
+  },
+  {
+    "index": 31,
+    "page": 16,
+    "xobj": "IM79",
+    "file": "ac-temp-031.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 29582,
+    "duplicateOf": null
+  },
+  {
+    "index": 32,
+    "page": 17,
+    "xobj": "IM82",
+    "file": "ac-temp-032.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 29547,
+    "duplicateOf": null
+  },
+  {
+    "index": 33,
+    "page": 17,
+    "xobj": "IM83",
+    "file": "ac-temp-033.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 30659,
+    "duplicateOf": null
+  },
+  {
+    "index": 34,
+    "page": 18,
+    "xobj": "IM86",
+    "file": "ac-temp-034.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 25189,
+    "duplicateOf": null
+  },
+  {
+    "index": 35,
+    "page": 18,
+    "xobj": "IM87",
+    "file": "ac-temp-035.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 29519,
+    "duplicateOf": null
+  },
+  {
+    "index": 36,
+    "page": 19,
+    "xobj": "IM90",
+    "file": "ac-temp-036.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 31079,
+    "duplicateOf": null
+  },
+  {
+    "index": 37,
+    "page": 19,
+    "xobj": "IM91",
+    "file": "ac-temp-037.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 38955,
+    "duplicateOf": null
+  },
+  {
+    "index": 38,
+    "page": 20,
+    "xobj": "IM94",
+    "file": "ac-temp-038.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 22982,
+    "duplicateOf": null
+  },
+  {
+    "index": 39,
+    "page": 20,
+    "xobj": "IM95",
+    "file": "ac-temp-039.jpg",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 42348,
+    "duplicateOf": null
+  },
+  {
+    "index": 40,
+    "page": 21,
+    "xobj": "IM98",
+    "file": "ac-temp-040.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 23479,
+    "duplicateOf": null
+  },
+  {
+    "index": 41,
+    "page": 21,
+    "xobj": "IM99",
+    "file": "ac-temp-041.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 25260,
+    "duplicateOf": null
+  },
+  {
+    "index": 42,
+    "page": 22,
+    "xobj": "IM102",
+    "file": "ac-temp-042.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 25094,
+    "duplicateOf": null
+  },
+  {
+    "index": 43,
+    "page": 22,
+    "xobj": "IM103",
+    "file": "ac-temp-043.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 23848,
+    "duplicateOf": null
+  },
+  {
+    "index": 44,
+    "page": 23,
+    "xobj": "IM106",
+    "file": "ac-temp-044.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 24252,
+    "duplicateOf": null
+  },
+  {
+    "index": 45,
+    "page": 23,
+    "xobj": "IM107",
+    "file": "ac-temp-045.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 23671,
+    "duplicateOf": null
+  },
+  {
+    "index": 46,
+    "page": 24,
+    "xobj": "IM110",
+    "file": "ac-temp-046.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 25145,
+    "duplicateOf": null
+  },
+  {
+    "index": 47,
+    "page": 24,
+    "xobj": "IM111",
+    "file": "ac-temp-047.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 23551,
+    "duplicateOf": null
+  },
+  {
+    "index": 48,
+    "page": 25,
+    "xobj": "IM114",
+    "file": "ac-temp-048.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 25239,
+    "duplicateOf": null
+  },
+  {
+    "index": 49,
+    "page": 25,
+    "xobj": "IM115",
+    "file": "ac-temp-049.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 24208,
+    "duplicateOf": null
+  },
+  {
+    "index": 50,
+    "page": 26,
+    "xobj": "IM118",
+    "file": "ac-temp-050.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 33681,
+    "duplicateOf": null
+  },
+  {
+    "index": 51,
+    "page": 26,
+    "xobj": "IM95",
+    "file": "ac-temp-051.jpg",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 42348,
+    "duplicateOf": "ac-temp-039.jpg"
+  },
+  {
+    "index": 52,
+    "page": 27,
+    "xobj": "IM121",
+    "file": "ac-temp-052.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 25756,
+    "duplicateOf": null
+  },
+  {
+    "index": 53,
+    "page": 27,
+    "xobj": "IM122",
+    "file": "ac-temp-053.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 23864,
+    "duplicateOf": null
+  },
+  {
+    "index": 54,
+    "page": 28,
+    "xobj": "IM125",
+    "file": "ac-temp-054.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 34507,
+    "duplicateOf": null
+  },
+  {
+    "index": 55,
+    "page": 28,
+    "xobj": "IM126",
+    "file": "ac-temp-055.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 33751,
+    "duplicateOf": null
+  },
+  {
+    "index": 56,
+    "page": 29,
+    "xobj": "IM129",
+    "file": "ac-temp-056.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 34574,
+    "duplicateOf": null
+  },
+  {
+    "index": 57,
+    "page": 29,
+    "xobj": "IM130",
+    "file": "ac-temp-057.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 39081,
+    "duplicateOf": null
+  },
+  {
+    "index": 58,
+    "page": 30,
+    "xobj": "IM133",
+    "file": "ac-temp-058.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 35649,
+    "duplicateOf": null
+  },
+  {
+    "index": 59,
+    "page": 30,
+    "xobj": "IM134",
+    "file": "ac-temp-059.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 35444,
+    "duplicateOf": null
+  },
+  {
+    "index": 60,
+    "page": 31,
+    "xobj": "IM137",
+    "file": "ac-temp-060.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 35187,
+    "duplicateOf": null
+  },
+  {
+    "index": 61,
+    "page": 31,
+    "xobj": "IM138",
+    "file": "ac-temp-061.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 34259,
+    "duplicateOf": null
+  },
+  {
+    "index": 62,
+    "page": 32,
+    "xobj": "IM141",
+    "file": "ac-temp-062.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 35086,
+    "duplicateOf": null
+  },
+  {
+    "index": 63,
+    "page": 32,
+    "xobj": "IM142",
+    "file": "ac-temp-063.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 35518,
+    "duplicateOf": null
+  },
+  {
+    "index": 64,
+    "page": 33,
+    "xobj": "IM145",
+    "file": "ac-temp-064.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 32929,
+    "duplicateOf": null
+  },
+  {
+    "index": 65,
+    "page": 33,
+    "xobj": "IM146",
+    "file": "ac-temp-065.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 31248,
+    "duplicateOf": null
+  },
+  {
+    "index": 66,
+    "page": 34,
+    "xobj": "IM149",
+    "file": "ac-temp-066.jpg",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 64889,
+    "duplicateOf": null
+  },
+  {
+    "index": 67,
+    "page": 34,
+    "xobj": "IM149",
+    "file": "ac-temp-067.jpg",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 64889,
+    "duplicateOf": "ac-temp-066.jpg"
+  },
+  {
+    "index": 68,
+    "page": 35,
+    "xobj": "IM152",
+    "file": "ac-temp-068.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 38815,
+    "duplicateOf": null
+  },
+  {
+    "index": 69,
+    "page": 35,
+    "xobj": "IM153",
+    "file": "ac-temp-069.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 28641,
+    "duplicateOf": null
+  },
+  {
+    "index": 70,
+    "page": 36,
+    "xobj": "IM156",
+    "file": "ac-temp-070.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 28525,
+    "duplicateOf": null
+  },
+  {
+    "index": 71,
+    "page": 36,
+    "xobj": "IM157",
+    "file": "ac-temp-071.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 29842,
+    "duplicateOf": null
+  },
+  {
+    "index": 72,
+    "page": 37,
+    "xobj": "IM160",
+    "file": "ac-temp-072.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 27224,
+    "duplicateOf": null
+  },
+  {
+    "index": 73,
+    "page": 37,
+    "xobj": "IM161",
+    "file": "ac-temp-073.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 25830,
+    "duplicateOf": null
+  },
+  {
+    "index": 74,
+    "page": 38,
+    "xobj": "IM164",
+    "file": "ac-temp-074.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 26436,
+    "duplicateOf": null
+  },
+  {
+    "index": 75,
+    "page": 38,
+    "xobj": "IM165",
+    "file": "ac-temp-075.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 30060,
+    "duplicateOf": null
+  },
+  {
+    "index": 76,
+    "page": 39,
+    "xobj": "IM168",
+    "file": "ac-temp-076.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 28812,
+    "duplicateOf": null
+  },
+  {
+    "index": 77,
+    "page": 39,
+    "xobj": "IM169",
+    "file": "ac-temp-077.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 25429,
+    "duplicateOf": null
+  },
+  {
+    "index": 78,
+    "page": 40,
+    "xobj": "IM172",
+    "file": "ac-temp-078.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 28598,
+    "duplicateOf": null
+  },
+  {
+    "index": 79,
+    "page": 40,
+    "xobj": "IM173",
+    "file": "ac-temp-079.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 29460,
+    "duplicateOf": null
+  },
+  {
+    "index": 80,
+    "page": 41,
+    "xobj": "IM176",
+    "file": "ac-temp-080.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 26332,
+    "duplicateOf": null
+  },
+  {
+    "index": 81,
+    "page": 41,
+    "xobj": "IM177",
+    "file": "ac-temp-081.jpg",
+    "width": 782,
+    "height": 737,
+    "bytes": 26445,
+    "duplicateOf": null
+  },
+  {
+    "index": 82,
+    "page": 42,
+    "xobj": "IM180",
+    "file": "ac-temp-082.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 29139,
+    "duplicateOf": null
+  },
+  {
+    "index": 83,
+    "page": 42,
+    "xobj": "IM181",
+    "file": "ac-temp-083.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 30910,
+    "duplicateOf": null
+  },
+  {
+    "index": 84,
+    "page": 43,
+    "xobj": "IM184",
+    "file": "ac-temp-084.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 29770,
+    "duplicateOf": null
+  },
+  {
+    "index": 85,
+    "page": 43,
+    "xobj": "IM185",
+    "file": "ac-temp-085.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 28826,
+    "duplicateOf": null
+  },
+  {
+    "index": 86,
+    "page": 44,
+    "xobj": "IM188",
+    "file": "ac-temp-086.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 27975,
+    "duplicateOf": null
+  },
+  {
+    "index": 87,
+    "page": 44,
+    "xobj": "IM189",
+    "file": "ac-temp-087.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 29814,
+    "duplicateOf": null
+  },
+  {
+    "index": 88,
+    "page": 45,
+    "xobj": "IM192",
+    "file": "ac-temp-088.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 32796,
+    "duplicateOf": null
+  },
+  {
+    "index": 89,
+    "page": 45,
+    "xobj": "IM193",
+    "file": "ac-temp-089.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 28002,
+    "duplicateOf": null
+  },
+  {
+    "index": 90,
+    "page": 46,
+    "xobj": "IM196",
+    "file": "ac-temp-090.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 28009,
+    "duplicateOf": null
+  },
+  {
+    "index": 91,
+    "page": 46,
+    "xobj": "IM197",
+    "file": "ac-temp-091.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 28585,
+    "duplicateOf": null
+  },
+  {
+    "index": 92,
+    "page": 47,
+    "xobj": "IM200",
+    "file": "ac-temp-092.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 28445,
+    "duplicateOf": null
+  },
+  {
+    "index": 93,
+    "page": 47,
+    "xobj": "IM201",
+    "file": "ac-temp-093.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 27660,
+    "duplicateOf": null
+  },
+  {
+    "index": 94,
+    "page": 48,
+    "xobj": "IM204",
+    "file": "ac-temp-094.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 29585,
+    "duplicateOf": null
+  },
+  {
+    "index": 95,
+    "page": 49,
+    "xobj": "IM207",
+    "file": "ac-temp-095.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 35304,
+    "duplicateOf": null
+  },
+  {
+    "index": 96,
+    "page": 49,
+    "xobj": "IM208",
+    "file": "ac-temp-096.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 33227,
+    "duplicateOf": null
+  },
+  {
+    "index": 97,
+    "page": 50,
+    "xobj": "IM211",
+    "file": "ac-temp-097.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 42444,
+    "duplicateOf": null
+  },
+  {
+    "index": 98,
+    "page": 50,
+    "xobj": "IM212",
+    "file": "ac-temp-098.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 35772,
+    "duplicateOf": null
+  },
+  {
+    "index": 99,
+    "page": 51,
+    "xobj": "IM215",
+    "file": "ac-temp-099.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 32926,
+    "duplicateOf": null
+  },
+  {
+    "index": 100,
+    "page": 51,
+    "xobj": "IM216",
+    "file": "ac-temp-100.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 28004,
+    "duplicateOf": null
+  },
+  {
+    "index": 101,
+    "page": 52,
+    "xobj": "IM219",
+    "file": "ac-temp-101.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 30399,
+    "duplicateOf": null
+  },
+  {
+    "index": 102,
+    "page": 52,
+    "xobj": "IM220",
+    "file": "ac-temp-102.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 32132,
+    "duplicateOf": null
+  },
+  {
+    "index": 103,
+    "page": 53,
+    "xobj": "IM223",
+    "file": "ac-temp-103.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 37840,
+    "duplicateOf": null
+  },
+  {
+    "index": 104,
+    "page": 53,
+    "xobj": "IM224",
+    "file": "ac-temp-104.jpg",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 77779,
+    "duplicateOf": null
+  },
+  {
+    "index": 105,
+    "page": 54,
+    "xobj": "IM224",
+    "file": "ac-temp-105.jpg",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 77779,
+    "duplicateOf": "ac-temp-104.jpg"
+  },
+  {
+    "index": 106,
+    "page": 54,
+    "xobj": "IM227",
+    "file": "ac-temp-106.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 33077,
+    "duplicateOf": null
+  },
+  {
+    "index": 107,
+    "page": 55,
+    "xobj": "IM230",
+    "file": "ac-temp-107.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 38444,
+    "duplicateOf": null
+  },
+  {
+    "index": 108,
+    "page": 55,
+    "xobj": "IM231",
+    "file": "ac-temp-108.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 32932,
+    "duplicateOf": null
+  },
+  {
+    "index": 109,
+    "page": 56,
+    "xobj": "IM234",
+    "file": "ac-temp-109.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 38154,
+    "duplicateOf": null
+  },
+  {
+    "index": 110,
+    "page": 56,
+    "xobj": "IM235",
+    "file": "ac-temp-110.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 33123,
+    "duplicateOf": null
+  },
+  {
+    "index": 111,
+    "page": 57,
+    "xobj": "IM238",
+    "file": "ac-temp-111.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 31157,
+    "duplicateOf": null
+  },
+  {
+    "index": 112,
+    "page": 57,
+    "xobj": "IM239",
+    "file": "ac-temp-112.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 41049,
+    "duplicateOf": null
+  },
+  {
+    "index": 113,
+    "page": 58,
+    "xobj": "IM242",
+    "file": "ac-temp-113.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 45403,
+    "duplicateOf": null
+  },
+  {
+    "index": 114,
+    "page": 58,
+    "xobj": "IM243",
+    "file": "ac-temp-114.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 40156,
+    "duplicateOf": null
+  },
+  {
+    "index": 115,
+    "page": 59,
+    "xobj": "IM246",
+    "file": "ac-temp-115.jpg",
+    "width": 751,
+    "height": 751,
+    "bytes": 40910,
+    "duplicateOf": null
+  }
+]

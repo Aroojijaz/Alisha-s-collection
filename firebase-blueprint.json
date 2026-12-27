@@ -1,0 +1,115 @@
+{
+  "entities": {
+    "Category": {
+      "title": "Category",
+      "description": "Storefront product category definition for Alisha's Collection.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "minLength": 1, "maxLength": 64, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "name": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "slug": { "type": "string", "minLength": 1, "maxLength": 64, "pattern": "^[a-z0-9\\-]+$" },
+        "description": { "type": "string", "maxLength": 400 },
+        "coverImage": { "type": "string", "maxLength": 500 },
+        "sortOrder": { "type": "integer" },
+        "isReviewBucket": { "type": "boolean" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "name", "slug", "sortOrder", "isReviewBucket", "updatedAt"]
+    },
+    "Product": {
+      "title": "Product",
+      "description": "Editable boutique product record. Incomplete items must remain draft with null price.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "minLength": 1, "maxLength": 64, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "sku": { "type": "string", "minLength": 1, "maxLength": 48, "pattern": "^[A-Z0-9_\\-]+$" },
+        "name": { "type": "string", "minLength": 1, "maxLength": 140 },
+        "categoryId": { "type": "string", "minLength": 1, "maxLength": 64, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "images": { "type": "array" },
+        "description": { "type": "string", "maxLength": 2000 },
+        "priceAed": { "type": "number" },
+        "stockQuantity": { "type": "integer" },
+        "availability": { "type": "string", "enum": ["in_stock", "low_stock", "out_of_stock", "pending_review"] },
+        "status": { "type": "string", "enum": ["draft", "published", "archived"] },
+        "featured": { "type": "boolean" },
+        "isNewArrival": { "type": "boolean" },
+        "isPopular": { "type": "boolean" },
+        "collectionTag": { "type": "string", "maxLength": 80 },
+        "notes": { "type": "string", "maxLength": 1000 },
+        "sourcePage": { "type": "integer" },
+        "needsReview": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" },
+        "createdBy": { "type": "string", "minLength": 1, "maxLength": 128 }
+      },
+      "required": ["id", "sku", "name", "categoryId", "images", "availability", "status", "featured", "isNewArrival", "isPopular", "needsReview", "createdAt", "updatedAt", "createdBy"]
+    },
+    "AdminProfile": {
+      "title": "AdminProfile",
+      "description": "Authorized admin profile metadata.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "email": { "type": "string", "format": "email", "maxLength": 254 },
+        "displayName": { "type": "string", "maxLength": 120 },
+        "role": { "type": "string", "enum": ["owner", "admin"] },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "email", "role", "createdAt", "updatedAt"]
+    },
+    "ImportHistory": {
+      "title": "ImportHistory",
+      "description": "Audit log of CSV and Excel product imports.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "minLength": 1, "maxLength": 64, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "fileName": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "totalRows": { "type": "integer" },
+        "createdCount": { "type": "integer" },
+        "updatedCount": { "type": "integer" },
+        "skippedCount": { "type": "integer" },
+        "errorCount": { "type": "integer" },
+        "importedBy": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "importedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "fileName", "totalRows", "createdCount", "updatedCount", "skippedCount", "errorCount", "importedBy", "importedAt"]
+    },
+    "StoreSettings": {
+      "title": "StoreSettings",
+      "description": "Public storefront hero video and contact configuration.",
+      "type": "object",
+      "properties": {
+        "heroVideoUrl": { "type": "string", "maxLength": 500 },
+        "heroPosterUrl": { "type": "string", "maxLength": 500 },
+        "heroTitle": { "type": "string", "maxLength": 80 },
+        "heroSubtitle": { "type": "string", "maxLength": 160 },
+        "whatsappNumber": { "type": "string", "maxLength": 32, "pattern": "^\\+[0-9]{8,15}$" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["heroVideoUrl", "heroPosterUrl", "heroTitle", "heroSubtitle", "whatsappNumber", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/categories/{categoryId}": {
+      "schema": { "$ref": "#/entities/Category" },
+      "description": "Publicly readable product categories managed exclusively by admins."
+    },
+    "/products/{productId}": {
+      "schema": { "$ref": "#/entities/Product" },
+      "description": "Product catalogue. Storefront reads only published items; admins manage drafts and reviews."
+    },
+    "/admins/{adminId}": {
+      "schema": { "$ref": "#/entities/AdminProfile" },
+      "description": "Private authorized admin profiles. Never readable publicly."
+    },
+    "/importHistory/{importId}": {
+      "schema": { "$ref": "#/entities/ImportHistory" },
+      "description": "Private admin log of CSV/Excel catalogue imports."
+    },
+    "/settings/{settingId}": {
+      "schema": { "$ref": "#/entities/StoreSettings" },
+      "description": "Public storefront hero video and WhatsApp ordering configuration."
+    }
+  }
+}

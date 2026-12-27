@@ -1,0 +1,136 @@
+@import "tailwindcss";
+
+@theme {
+  /* Strict 60 / 30 / 10 Editorial Luxury Palette */
+  --color-cream: #FFFFFF;
+  --color-cream-deep: #FAF5F7;
+  --color-blush: #F7E8ED;
+  --color-blush-soft: #FBF4F6;
+  --color-rose: #B88A9D;
+  --color-rose-deep: #96687C;
+  --color-rose-ink: #292329;
+  --color-ink: #292329;
+  --color-ink-muted: #665B63;
+  --color-hairline: #E8DFE2;
+  --color-charcoal: #292329;
+
+  /* Editorial Typography */
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    background-color: #FFFFFF;
+    color: #292329;
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: #FFFFFF;
+    color: #292329;
+    margin: 0;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+  }
+
+  /* Prevent Safari/Chrome sticky breakage by clipping only horizontally inside wrappers */
+  #root {
+    min-height: 100vh;
+    overflow-x: clip;
+  }
+
+  button, a, select, input, textarea {
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+/* Refined minimalist scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FFFFFF;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #DCCCD2;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #B88A9D;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Keep original black logo crisp on pure white & soft blush */
+.brand-logo-original {
+  mix-blend-mode: multiply;
+}
+
+/* Subtle editorial link underline animation */
+.editorial-link {
+  position: relative;
+}
+
+.editorial-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 100%;
+  height: 1px;
+  background-color: #B88A9D;
+  transform: scaleX(0);
+  transform-origin: right center;
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.editorial-link:hover::after,
+.editorial-link[data-active="true"]::after {
+  transform: scaleX(1);
+  transform-origin: left center;
+}
+
+/* Subtle cinematic drift on hero video/poster without layout shift */
+@keyframes heroSlowScale {
+  from {
+    transform: scale(1.04);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+
+.hero-media-settle {
+  animation: heroSlowScale 9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-media-settle {
+    animation: none;
+  }
+}
