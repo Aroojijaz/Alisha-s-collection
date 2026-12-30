@@ -21,6 +21,7 @@ interface ProductReviewPanelProps {
   mode: 'review' | 'all';
   products: ProductRecord[];
   categories: CategoryRecord[];
+  pendingSyncCount: number;
   seedingProgress: { done: number; total: number } | null;
   onSeedCatalog: () => Promise<void>;
   onEdit: (product: ProductRecord) => void;
@@ -36,6 +37,7 @@ export function ProductReviewPanel({
   mode,
   products,
   categories,
+  pendingSyncCount,
   seedingProgress,
   onSeedCatalog,
   onEdit,
@@ -50,10 +52,7 @@ export function ProductReviewPanel({
   const [confirmDeleteId, setConfirmDeleteId] = useState<string | null>(null);
   const [actionMessage, setActionMessage] = useState<string | null>(null);
 
-  const missingFromDbCount = useMemo(() => {
-    const existing = new Set(products.map((p) => p.sku.toUpperCase()));
-    return EXTRACTED_CATALOG_PRODUCTS.filter((p) => !existing.has(p.sku.toUpperCase())).length;
-  }, [products]);
+  const missingFromDbCount = pendingSyncCount;
 
   const catNameById = useMemo(
     () => new Map(categories.map((c) => [c.id, c.name])),
@@ -99,7 +98,7 @@ export function ProductReviewPanel({
               {missingFromDbCount} catalogue products ready to sync into your database
             </p>
             <p className="text-xs text-ink-muted leading-relaxed">
-              Imports all 112 unique uploaded photos plus Soul &amp; Swag with clean titles and descriptions, saved as Drafts with blank AED prices. Existing edits are never overwritten.
+              Imports all {EXTRACTED_CATALOG_PRODUCTS.length} unique catalog products (including Soul &amp; Swag) with original names and short descriptions, saved as Drafts with blank AED prices. Existing edits are never overwritten.
             </p>
           </div>
           <button
@@ -211,7 +210,7 @@ export function ProductReviewPanel({
           <p className="font-serif text-2xl text-ink">No products in this view</p>
           <p className="text-xs text-ink-muted mt-2">
             {products.length === 0
-              ? 'Click "Sync Drafts" above to stage all 114 products into your database for review.'
+              ? `Click "Sync Drafts" above to stage all ${EXTRACTED_CATALOG_PRODUCTS.length} products into your database for review.`
               : 'Adjust your filter or search query to inspect other items.'}
           </p>
         </div>

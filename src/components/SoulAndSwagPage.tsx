@@ -157,7 +157,7 @@ export function SoulAndSwagPage({
                       <button
                         type="button"
                         onClick={() => onAddToCart(soulPublished)}
-                        className="inline-flex items-center gap-2 px-6 py-3 bg-charcoal text-white text-xs font-medium tracking-[0.12em] uppercase hover:bg-rose-deep transition-colors cursor-pointer"
+                        className="inline-flex items-center gap-2 px-6 py-3 bg-rose-deep text-white text-xs font-medium tracking-[0.12em] uppercase hover:bg-[#7D5365] transition-colors cursor-pointer"
                       >
                         <ShoppingBag className="w-3.5 h-3.5" />
                         <span>Add to Bag</span>
@@ -255,7 +255,7 @@ export function SoulAndSwagPage({
                       <button
                         type="button"
                         onClick={() => onAddToCart(swagPublished)}
-                        className="inline-flex items-center gap-2 px-6 py-3 bg-charcoal text-white text-xs font-medium tracking-[0.12em] uppercase hover:bg-rose-deep transition-colors cursor-pointer"
+                        className="inline-flex items-center gap-2 px-6 py-3 bg-rose-deep text-white text-xs font-medium tracking-[0.12em] uppercase hover:bg-[#7D5365] transition-colors cursor-pointer"
                       >
                         <ShoppingBag className="w-3.5 h-3.5" />
                         <span>Add to Bag</span>

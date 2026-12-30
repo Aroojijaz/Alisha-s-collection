@@ -524,7 +524,7 @@ export function HomePage({
                       <button
                         type="button"
                         onClick={() => onAddToCart(soulProduct)}
-                        className="px-6 py-3 bg-charcoal text-white text-[11px] font-medium tracking-[0.14em] uppercase hover:bg-rose-deep transition-colors cursor-pointer"
+                        className="px-6 py-3 bg-rose-deep text-white text-[11px] font-medium tracking-[0.14em] uppercase hover:bg-[#7D5365] transition-colors cursor-pointer"
                       >
                         Add to Bag
                       </button>
@@ -606,7 +606,7 @@ export function HomePage({
                       <button
                         type="button"
                         onClick={() => onAddToCart(swagProduct)}
-                        className="px-6 py-3 bg-charcoal text-white text-[11px] font-medium tracking-[0.14em] uppercase hover:bg-rose-deep transition-colors cursor-pointer"
+                        className="px-6 py-3 bg-rose-deep text-white text-[11px] font-medium tracking-[0.14em] uppercase hover:bg-[#7D5365] transition-colors cursor-pointer"
                       >
                         Add to Bag
                       </button>

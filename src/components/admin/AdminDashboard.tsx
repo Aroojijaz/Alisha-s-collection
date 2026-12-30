@@ -66,6 +66,7 @@ export function AdminDashboard({
   const [tab, setTab] = useState<AdminTab>('overview');
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [products, setProducts] = useState<ProductRecord[]>([]);
+  const [firestoreIds, setFirestoreIds] = useState<Set<string>>(() => new Set());
   const [importHistory, setImportHistory] = useState<ImportHistoryRecord[]>([]);
   const [adminProfile, setAdminProfile] = useState<AdminProfile | null>(null);
   const [loading, setLoading] = useState(true);
@@ -82,12 +83,45 @@ export function AdminDashboard({
     setLoadError(null);
     try {
       await ensureOwnerAdminProfile();
-      const [allProducts, history, profile] = await Promise.all([
+      const [dbProducts, history, profile] = await Promise.all([
         fetchAllProductsAdmin(),
         fetchImportHistory(),
         fetchAdminProfile(userUid),
       ]);
-      setProducts(allProducts);
+
+      // Merge live Firestore records over EXTRACTED_CATALOG_PRODUCTS so every
+      // product listed on the website is visible and editable inside Admin.
+      const dbById = new Map<string, ProductRecord>();
+      const dbBySku = new Map<string, ProductRecord>();
+      const dbIds = new Set<string>();
+      for (const p of dbProducts) {
+        dbById.set(p.id, p);
+        dbIds.add(p.id);
+        if (p.sku) dbBySku.set(p.sku.trim().toLowerCase(), p);
+      }
+
+      const matchedDbIds = new Set<string>();
+      const merged: ProductRecord[] = [];
+      for (const base of EXTRACTED_CATALOG_PRODUCTS) {
+        const override =
+          dbById.get(base.id) ?? (base.sku ? dbBySku.get(base.sku.trim().toLowerCase()) : undefined);
+        if (override) {
+          matchedDbIds.add(override.id);
+          if (override.status !== 'archived') {
+            merged.push(override);
+          }
+        } else {
+          merged.push(base);
+        }
+      }
+      for (const p of dbProducts) {
+        if (!matchedDbIds.has(p.id) && p.status !== 'archived') {
+          merged.push(p);
+        }
+      }
+
+      setFirestoreIds(dbIds);
+      setProducts(merged);
       setImportHistory(history);
       setAdminProfile(profile);
     } catch (err) {
@@ -118,12 +152,16 @@ export function AdminDashboard({
   }, [products]);
 
   const pendingSeedCount = useMemo(() => {
-    const existing = new Set(products.map((p) => p.sku.toUpperCase()));
-    return EXTRACTED_CATALOG_PRODUCTS.filter((p) => !existing.has(p.sku.toUpperCase())).length;
-  }, [products]);
+    const dbSkus = new Set(
+      products.filter((p) => firestoreIds.has(p.id)).map((p) => p.sku.toUpperCase()),
+    );
+    return EXTRACTED_CATALOG_PRODUCTS.filter((p) => !dbSkus.has(p.sku.toUpperCase())).length;
+  }, [products, firestoreIds]);
 
   const handleSeedCatalog = async () => {
-    const existingSkus = new Set(products.map((p) => p.sku.toUpperCase()));
+    const existingSkus = new Set(
+      products.filter((p) => firestoreIds.has(p.id)).map((p) => p.sku.toUpperCase()),
+    );
     setSeedingProgress({ done: 0, total: pendingSeedCount || EXTRACTED_CATALOG_PRODUCTS.length });
     setLoadError(null);
     try {
@@ -138,25 +176,38 @@ export function AdminDashboard({
     }
   };
 
+  const persistProductRecord = async (record: ProductRecord, forceCreate = false) => {
+    if (forceCreate || !firestoreIds.has(record.id)) {
+      const created = await createProductAdmin(record);
+      setFirestoreIds((prev) => {
+        const next = new Set(prev);
+        next.add(created.id);
+        return next;
+      });
+      return created;
+    }
+    return updateProductAdmin(record);
+  };
+
   const handleSaveProduct = async (product: ProductRecord) => {
     if (editorState?.isNew) {
-      const created = await createProductAdmin(product);
+      const created = await persistProductRecord(product, true);
       setProducts((prev) => [created, ...prev].sort((a, b) => a.sku.localeCompare(b.sku)));
     } else {
-      const updated = await updateProductAdmin(product);
+      const updated = await persistProductRecord(product);
       setProducts((prev) => prev.map((p) => (p.id === updated.id ? updated : p)));
     }
     await onRefreshPublicData();
   };
 
   const handleQuickCategoryChange = async (product: ProductRecord, newCategoryId: string) => {
-    const updated = await updateProductAdmin({ ...product, categoryId: newCategoryId });
+    const updated = await persistProductRecord({ ...product, categoryId: newCategoryId });
     setProducts((prev) => prev.map((p) => (p.id === updated.id ? updated : p)));
     await onRefreshPublicData();
   };
 
   const handleApproveProduct = async (product: ProductRecord) => {
-    const updated = await updateProductAdmin({
+    const updated = await persistProductRecord({
       ...product,
       status: 'published',
       needsReview: false,
@@ -168,7 +219,7 @@ export function AdminDashboard({
   };
 
   const handleSaveDraft = async (product: ProductRecord) => {
-    const updated = await updateProductAdmin({
+    const updated = await persistProductRecord({
       ...product,
       status: 'draft',
       needsReview: true,
@@ -178,7 +229,23 @@ export function AdminDashboard({
   };
 
   const handleDeleteProduct = async (product: ProductRecord) => {
-    await deleteProductAdmin(product.id);
+    const isBaseCatalogItem = EXTRACTED_CATALOG_PRODUCTS.some((p) => p.id === product.id);
+    if (isBaseCatalogItem) {
+      // Keep an archived override in Firestore so the item stays hidden on storefront and admin
+      const archived = await persistProductRecord({ ...product, status: 'archived' });
+      setFirestoreIds((prev) => {
+        const next = new Set(prev);
+        next.add(archived.id);
+        return next;
+      });
+    } else if (firestoreIds.has(product.id)) {
+      await deleteProductAdmin(product.id);
+      setFirestoreIds((prev) => {
+        const next = new Set(prev);
+        next.delete(product.id);
+        return next;
+      });
+    }
     setProducts((prev) => prev.filter((p) => p.id !== product.id));
     await onRefreshPublicData();
   };
@@ -470,7 +537,7 @@ export function AdminDashboard({
               {/* Primary KPI Strip */}
               <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
                 {[
-                  { label: 'Total in Database', value: stats.total },
+                  { label: 'Total Products', value: stats.total },
                   { label: 'Published Live', value: stats.published },
                   { label: 'Drafts', value: stats.drafts },
                   { label: 'Awaiting Price', value: stats.missingPrice },
@@ -559,6 +626,7 @@ export function AdminDashboard({
               mode="review"
               products={products}
               categories={categories}
+              pendingSyncCount={pendingSeedCount}
               seedingProgress={seedingProgress}
               onSeedCatalog={handleSeedCatalog}
               onEdit={(product) => setEditorState({ product, isNew: false })}
@@ -572,6 +640,7 @@ export function AdminDashboard({
               mode="all"
               products={products}
               categories={categories}
+              pendingSyncCount={pendingSeedCount}
               seedingProgress={seedingProgress}
               onSeedCatalog={handleSeedCatalog}
               onEdit={(product) => setEditorState({ product, isNew: false })}

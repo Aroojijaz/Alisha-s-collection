@@ -147,6 +147,66 @@ export const DETECTED_DUPLICATES: DuplicateAuditItem[] = [
     "page": 54,
     "duplicateOf": "ac-temp-104.jpg",
     "note": "Exact duplicate image of ac-temp-104.jpg detected on PDF page 54."
+  },
+  {
+    "file": "ac-temp-130.jpg",
+    "page": 82,
+    "duplicateOf": "ac-temp-130.jpg",
+    "note": "PDF page 82 exact duplicate of page 74 (ac-temp-130.jpg)."
+  },
+  {
+    "file": "ac-temp-129.jpg",
+    "page": 83,
+    "duplicateOf": "ac-temp-129.jpg",
+    "note": "PDF page 83 exact duplicate of page 73 (ac-temp-129.jpg)."
+  },
+  {
+    "file": "ac-temp-128.jpg",
+    "page": 84,
+    "duplicateOf": "ac-temp-128.jpg",
+    "note": "PDF page 84 exact duplicate of page 72 (ac-temp-128.jpg)."
+  },
+  {
+    "file": "ac-temp-127.jpg",
+    "page": 85,
+    "duplicateOf": "ac-temp-127.jpg",
+    "note": "PDF page 85 exact duplicate of page 71 (ac-temp-127.jpg)."
+  },
+  {
+    "file": "ac-temp-141.jpg",
+    "page": 98,
+    "duplicateOf": "ac-temp-141.jpg",
+    "note": "PDF page 98 same product photo variant as page 89 (ac-temp-141.jpg)."
+  },
+  {
+    "file": "ac-temp-149.jpg",
+    "page": 99,
+    "duplicateOf": "ac-temp-149.jpg",
+    "note": "PDF page 99 exact duplicate of page 97 (ac-temp-149.jpg)."
+  },
+  {
+    "file": "ac-temp-149.jpg",
+    "page": 100,
+    "duplicateOf": "ac-temp-149.jpg",
+    "note": "PDF page 100 exact duplicate of page 97 (ac-temp-149.jpg)."
+  },
+  {
+    "file": "ac-temp-138.jpg",
+    "page": 109,
+    "duplicateOf": "ac-temp-138.jpg",
+    "note": "PDF page 109 same bag as page 86 (ac-temp-138.jpg)."
+  },
+  {
+    "file": "ac-temp-150.jpg",
+    "page": 116,
+    "duplicateOf": "ac-temp-150.jpg",
+    "note": "PDF page 116 same perfume variant as page 101 (ac-temp-150.jpg)."
+  },
+  {
+    "file": "ac-temp-141.jpg",
+    "page": 120,
+    "duplicateOf": "ac-temp-141.jpg",
+    "note": "PDF page 120 same perfume lifestyle shot as page 89 (ac-temp-141.jpg)."
   }
 ];
 
@@ -2545,6 +2605,1119 @@ export const EXTRACTED_CATALOG_PRODUCTS: ProductRecord[] = [
     "collectionTag": "New Collection",
     "notes": "Imported from uploaded PDF page 59 (original file ac-temp-115.jpg).",
     "sourcePage": 59,
+    "needsReview": true
+  },
+  {
+    "id": "ac-temp-113",
+    "sku": "AC-TEMP-113",
+    "name": "Versace Eros Eau de Parfum",
+    "categoryId": "perfumes",
+    "images": [
+      "/assets/products/ac-temp-116.jpg"
+    ],
+    "description": "Teal embossed Medusa bottle, fresh bold scent.",
+    "priceAed": null,
+    "stockQuantity": null,
+    "availability": "pending_review",
+    "status": "draft",
+    "featured": false,
+    "isNewArrival": true,
+    "isPopular": false,
+    "collectionTag": "New Collection",
+    "notes": "Imported from uploaded PDF page 60 (original file ac-temp-116.jpg).",
+    "sourcePage": 60,
+    "needsReview": true
+  },
+  {
+    "id": "ac-temp-114",
+    "sku": "AC-TEMP-114",
+    "name": "Giorgio Armani Code",
+    "categoryId": "perfumes",
+    "images": [
+      "/assets/products/ac-temp-117.jpg"
+    ],
+    "description": "Sleek black bottle, warm woody scent.",
+    "priceAed": null,
+    "stockQuantity": null,
+    "availability": "pending_review",
+    "status": "draft",
+    "featured": false,
+    "isNewArrival": true,
+    "isPopular": false,
+    "collectionTag": "New Collection",
+    "notes": "Imported from uploaded PDF page 61 (original file ac-temp-117.jpg).",
+    "sourcePage": 61,
+    "needsReview": true
+  },
+  {
+    "id": "ac-temp-115",
+    "sku": "AC-TEMP-115",
+    "name": "Chanel Allure Homme Sport",
+    "categoryId": "perfumes",
+    "images": [
+      "/assets/products/ac-temp-118.jpg"
+    ],
+    "description": "Silver bottle, crisp sporty fresh scent.",
+    "priceAed": null,
+    "stockQuantity": null,
+    "availability": "pending_review",
+    "status": "draft",
+    "featured": false,
+    "isNewArrival": true,
+    "isPopular": false,
+    "collectionTag": "New Collection",
+    "notes": "Imported from uploaded PDF page 62 (original file ac-temp-118.jpg).",
+    "sourcePage": 62,
+    "needsReview": true
+  },
+  {
+    "id": "ac-temp-116",
+    "sku": "AC-TEMP-116",
+    "name": "Chanel Chance Eau Tendre",
+    "categoryId": "perfumes",
+    "images": [
+      "/assets/products/ac-temp-119.jpg"
+    ],
+    "description": "Round pink glass bottle, soft floral scent.",
+    "priceAed": null,
+    "stockQuantity": null,
+    "availability": "pending_review",
+    "status": "draft",
+    "featured": false,
+    "isNewArrival": true,
+    "isPopular": false,
+    "collectionTag": "New Collection",
+    "notes": "Imported from uploaded PDF page 63 (original file ac-temp-119.jpg).",
+    "sourcePage": 63,
+    "needsReview": true
+  },
+  {
+    "id": "ac-temp-117",
+    "sku": "AC-TEMP-117",
+    "name": "Dior Poison Eau de Toilette",
+    "categoryId": "perfumes",
+    "images": [
+      "/assets/products/ac-temp-120.jpg"
+    ],
+    "description": "Deep purple bottle, rich evening scent.",
+    "priceAed": null,
+    "stockQuantity": null,
+    "availability": "pending_review",
+    "status": "draft",
+    "featured": false,
+    "isNewArrival": true,
+    "isPopular": false,
+    "collectionTag": "New Collection",
+    "notes": "Imported from uploaded PDF page 64 (original file ac-temp-120.jpg).",
+    "sourcePage": 64,
+    "needsReview": true
+  },
+  {
+    "id": "ac-temp-118",
+    "sku": "AC-TEMP-118",
+    "name": "Chanel N°5 Eau de Parfum",
+    "categoryId": "perfumes",
+    "images": [
+      "/assets/products/ac-temp-121.jpg"
+    ],
+    "description": "Classic square glass bottle, floral scent.",
+    "priceAed": null,
+    "stockQuantity": null,
+    "availability": "pending_review",
+    "status": "draft",
+    "featured": false,
+    "isNewArrival": true,
+    "isPopular": false,
+    "collectionTag": "New Collection",
+    "notes": "Imported from uploaded PDF page 65 (original file ac-temp-121.jpg).",
+    "sourcePage": 65,
+    "needsReview": true
+  },
+  {
+    "id": "ac-temp-119",
+    "sku": "AC-TEMP-119",
+    "name": "Givenchy Pour Homme",
+    "categoryId": "perfumes",
+    "images": [
+      "/assets/products/ac-temp-122.jpg"
+    ],
+    "description": "Burgundy and clear bottle, woody men scent.",
+    "priceAed": null,
+    "stockQuantity": null,
+    "availability": "pending_review",
+    "status": "draft",
+    "featured": false,
+    "isNewArrival": true,
+    "isPopular": false,
+    "collectionTag": "New Collection",
+    "notes": "Imported from uploaded PDF page 66 (original file ac-temp-122.jpg).",
+    "sourcePage": 66,
+    "needsReview": true
+  },
+  {
+    "id": "ac-temp-120",
+    "sku": "AC-TEMP-120",
+    "name": "Gucci Black Embossed Chain Bag",
+    "categoryId": "hand-bags",
+    "images": [
+      "/assets/products/ac-temp-123.jpg"
+    ],
+    "description": "Black embossed shoulder bag, gold chain strap.",
+    "priceAed": null,
+    "stockQuantity": null,
+    "availability": "pending_review",
+    "status": "draft",
+    "featured": false,
+    "isNewArrival": true,
+    "isPopular": false,
+    "collectionTag": "New Collection",
+    "notes": "Imported from uploaded PDF page 67 (original file ac-temp-123.jpg).",
+    "sourcePage": 67,
+    "needsReview": true
+  },
+  {
+    "id": "ac-temp-121",
+    "sku": "AC-TEMP-121",
+    "name": "Marc Jacobs The Tote Bag",
+    "categoryId": "hand-bags",
+    "images": [
+      "/assets/products/ac-temp-124.jpg"
+    ],
+    "description": "Beige canvas tote with brown logo trim.",
+    "priceAed": null,
+    "stockQuantity": null,
+    "availability": "pending_review",
+    "status": "draft",
+    "featured": false,
+    "isNewArrival": true,
+    "isPopular": false,
+    "collectionTag": "New Collection",
+    "notes": "Imported from uploaded PDF page 68 (original file ac-temp-124.jpg).",
+    "sourcePage": 68,
+    "needsReview": true
+  },
+  {
+    "id": "ac-temp-122",
+    "sku": "AC-TEMP-122",
+    "name": "Chanel Black Quilted Bucket Bag",
+    "categoryId": "hand-bags",
+    "images": [
+      "/assets/products/ac-temp-125.jpg"
+    ],
+    "description": "Black quilted drawstring bag with pouch.",
+    "priceAed": null,
+    "stockQuantity": null,
+    "availability": "pending_review",
+    "status": "draft",
+    "featured": false,
+    "isNewArrival": true,
+    "isPopular": false,
+    "collectionTag": "New Collection",
+    "notes": "Imported from uploaded PDF page 69 (original file ac-temp-125.jpg).",
+    "sourcePage": 69,
+    "needsReview": true
+  },
+  {
+    "id": "ac-temp-123",
+    "sku": "AC-TEMP-123",
+    "name": "Goyard Dark Chevron Tote Bag",
+    "categoryId": "hand-bags",
+    "images": [
+      "/assets/products/ac-temp-126.jpg"
+    ],
+    "description": "Dark chevron tote bag with brown trim.",
+    "priceAed": null,
+    "stockQuantity": null,
+    "availability": "pending_review",
+    "status": "draft",
+    "featured": false,
+    "isNewArrival": true,
+    "isPopular": false,
+    "collectionTag": "New Collection",
+    "notes": "Imported from uploaded PDF page 70 (original file ac-temp-126.jpg).",
+    "sourcePage": 70,
+    "needsReview": true
+  },
+  {
+    "id": "ac-temp-124",
+    "sku": "AC-TEMP-124",
+    "name": "Paco Rabanne 1 Million",
+    "categoryId": "perfumes",
+    "images": [
+      "/assets/products/ac-temp-127.jpg"
+    ],
+    "description": "Gold bar bottle with matching gold box.",
+    "priceAed": null,
+    "stockQuantity": null,
+    "availability": "pending_review",
+    "status": "draft",
+    "featured": false,
+    "isNewArrival": true,
+    "isPopular": false,
+    "collectionTag": "New Collection",
+    "notes": "Imported from uploaded PDF page 71 (original file ac-temp-127.jpg).",
+    "sourcePage": 71,
+    "needsReview": true
+  },
+  {
+    "id": "ac-temp-125",
+    "sku": "AC-TEMP-125",
+    "name": "Gucci Guilty Eau de Parfum",
+    "categoryId": "perfumes",
+    "images": [
+      "/assets/products/ac-temp-128.jpg"
+    ],
+    "description": "Amber glass bottle with dark brown box.",
+    "priceAed": null,
+    "stockQuantity": null,
+    "availability": "pending_review",
+    "status": "draft",
+    "featured": false,
+    "isNewArrival": true,
+    "isPopular": false,
+    "collectionTag": "New Collection",
+    "notes": "Imported from uploaded PDF page 72 (original file ac-temp-128.jpg).",
+    "sourcePage": 72,
+    "needsReview": true
+  },
+  {
+    "id": "ac-temp-126",
+    "sku": "AC-TEMP-126",
+    "name": "Maison Francis Kurkdjian À la rose",
+    "categoryId": "perfumes",
+    "images": [
+      "/assets/products/ac-temp-129.jpg"
+    ],
+    "description": "Rose floral perfume with cream gift box.",
+    "priceAed": null,
+    "stockQuantity": null,
+    "availability": "pending_review",
+    "status": "draft",
+    "featured": false,
+    "isNewArrival": true,
+    "isPopular": false,
+    "collectionTag": "New Collection",
+    "notes": "Imported from uploaded PDF page 73 (original file ac-temp-129.jpg).",
+    "sourcePage": 73,
+    "needsReview": true
+  },
+  {
+    "id": "ac-temp-127",
+    "sku": "AC-TEMP-127",
+    "name": "Taupe Pleated Metal-Handle Clutch",
+    "categoryId": "hand-bags",
+    "images": [
+      "/assets/products/ac-temp-130.jpg"
+    ],
+    "description": "Taupe pleated clutch, gold metal handles.",
+    "priceAed": null,
+    "stockQuantity": null,
+    "availability": "pending_review",
+    "status": "draft",
+    "featured": false,
+    "isNewArrival": true,
+    "isPopular": false,
+    "collectionTag": "New Collection",
+    "notes": "Imported from uploaded PDF page 74 (original file ac-temp-130.jpg).",
+    "sourcePage": 74,
+    "needsReview": true
+  },
+  {
+    "id": "ac-temp-128",
+    "sku": "AC-TEMP-128",
+    "name": "Goyard Light Grey Mini Tote",
+    "categoryId": "hand-bags",
+    "images": [
+      "/assets/products/ac-temp-131.jpg"
+    ],
+    "description": "Light grey chevron tote with small pouch.",
+    "priceAed": null,
+    "stockQuantity": null,
+    "availability": "pending_review",
+    "status": "draft",
+    "featured": false,
+    "isNewArrival": true,
+    "isPopular": false,
+    "collectionTag": "New Collection",
+    "notes": "Imported from uploaded PDF page 75 (original file ac-temp-131.jpg).",
+    "sourcePage": 75,
+    "needsReview": true
+  },
+  {
+    "id": "ac-temp-129",
+    "sku": "AC-TEMP-129",
+    "name": "Prada Milano Black Crossbody Bag",
+    "categoryId": "hand-bags",
+    "images": [
+      "/assets/products/ac-temp-132.jpg"
+    ],
+    "description": "Black shoulder bag with wide logo strap.",
+    "priceAed": null,
+    "stockQuantity": null,
+    "availability": "pending_review",
+    "status": "draft",
+    "featured": false,
+    "isNewArrival": true,
+    "isPopular": false,
+    "collectionTag": "New Collection",
+    "notes": "Imported from uploaded PDF page 76 (original file ac-temp-132.jpg).",
+    "sourcePage": 76,
+    "needsReview": true
+  },
+  {
+    "id": "ac-temp-130",
+    "sku": "AC-TEMP-130",
+    "name": "Chanel Black Patent Top-Handle Bag",
+    "categoryId": "hand-bags",
+    "images": [
+      "/assets/products/ac-temp-133.jpg"
+    ],
+    "description": "Glossy black quilted mini bag, gold chain.",
+    "priceAed": null,
+    "stockQuantity": null,
+    "availability": "pending_review",
+    "status": "draft",
+    "featured": false,
+    "isNewArrival": true,
+    "isPopular": false,
+    "collectionTag": "New Collection",
+    "notes": "Imported from uploaded PDF page 77 (original file ac-temp-133.jpg).",
+    "sourcePage": 77,
+    "needsReview": true
+  },
+  {
+    "id": "ac-temp-131",
+    "sku": "AC-TEMP-131",
+    "name": "YSL Libre L'Eau Nue",
+    "categoryId": "perfumes",
+    "images": [
+      "/assets/products/ac-temp-134.jpg"
+    ],
+    "description": "White bottle with gold logo and gift box.",
+    "priceAed": null,
+    "stockQuantity": null,
+    "availability": "pending_review",
+    "status": "draft",
+    "featured": false,
+    "isNewArrival": true,
+    "isPopular": false,
+    "collectionTag": "New Collection",
+    "notes": "Imported from uploaded PDF page 78 (original file ac-temp-134.jpg).",
+    "sourcePage": 78,
+    "needsReview": true
+  },
+  {
+    "id": "ac-temp-132",
+    "sku": "AC-TEMP-132",
+    "name": "Dior Joy Eau de Parfum",
+    "categoryId": "perfumes",
+    "images": [
+      "/assets/products/ac-temp-135.jpg"
+    ],
+    "description": "Soft pink glass bottle with matching box.",
+    "priceAed": null,
+    "stockQuantity": null,
+    "availability": "pending_review",
+    "status": "draft",
+    "featured": false,
+    "isNewArrival": true,
+    "isPopular": false,
+    "collectionTag": "New Collection",
+    "notes": "Imported from uploaded PDF page 79 (original file ac-temp-135.jpg).",
+    "sourcePage": 79,
+    "needsReview": true
+  },
+  {
+    "id": "ac-temp-133",
+    "sku": "AC-TEMP-133",
+    "name": "Dior Fahrenheit Parfum",
+    "categoryId": "perfumes",
+    "images": [
+      "/assets/products/ac-temp-136.jpg"
+    ],
+    "description": "Red and black gradient bottle with box.",
+    "priceAed": null,
+    "stockQuantity": null,
+    "availability": "pending_review",
+    "status": "draft",
+    "featured": false,
+    "isNewArrival": true,
+    "isPopular": false,
+    "collectionTag": "New Collection",
+    "notes": "Imported from uploaded PDF page 80 (original file ac-temp-136.jpg).",
+    "sourcePage": 80,
+    "needsReview": true
+  },
+  {
+    "id": "ac-temp-134",
+    "sku": "AC-TEMP-134",
+    "name": "YSL Libre Eau de Parfum",
+    "categoryId": "perfumes",
+    "images": [
+      "/assets/products/ac-temp-137.jpg"
+    ],
+    "description": "Clear gold-liquid bottle with gift box.",
+    "priceAed": null,
+    "stockQuantity": null,
+    "availability": "pending_review",
+    "status": "draft",
+    "featured": false,
+    "isNewArrival": true,
+    "isPopular": false,
+    "collectionTag": "New Collection",
+    "notes": "Imported from uploaded PDF page 81 (original file ac-temp-137.jpg).",
+    "sourcePage": 81,
+    "needsReview": true
+  },
+  {
+    "id": "ac-temp-135",
+    "sku": "AC-TEMP-135",
+    "name": "Louis Vuitton Capucines Cream Bag",
+    "categoryId": "hand-bags",
+    "images": [
+      "/assets/products/ac-temp-138.jpg"
+    ],
+    "description": "Cream leather top-handle bag, beige trim.",
+    "priceAed": null,
+    "stockQuantity": null,
+    "availability": "pending_review",
+    "status": "draft",
+    "featured": false,
+    "isNewArrival": true,
+    "isPopular": false,
+    "collectionTag": "New Collection",
+    "notes": "Imported from uploaded PDF page 86 (original file ac-temp-138.jpg).",
+    "sourcePage": 86,
+    "needsReview": true
+  },
+  {
+    "id": "ac-temp-136",
+    "sku": "AC-TEMP-136",
+    "name": "Dior Homme",
+    "categoryId": "perfumes",
+    "images": [
+      "/assets/products/ac-temp-139.jpg"
+    ],
+    "description": "Clear square bottle with silver gift box.",
+    "priceAed": null,
+    "stockQuantity": null,
+    "availability": "pending_review",
+    "status": "draft",
+    "featured": false,
+    "isNewArrival": true,
+    "isPopular": false,
+    "collectionTag": "New Collection",
+    "notes": "Imported from uploaded PDF page 87 (original file ac-temp-139.jpg).",
+    "sourcePage": 87,
+    "needsReview": true
+  },
+  {
+    "id": "ac-temp-137",
+    "sku": "AC-TEMP-137",
+    "name": "Byredo Bal d'Afrique",
+    "categoryId": "perfumes",
+    "images": [
+      "/assets/products/ac-temp-140.jpg"
+    ],
+    "description": "Rounded clear bottle with white box.",
+    "priceAed": null,
+    "stockQuantity": null,
+    "availability": "pending_review",
+    "status": "draft",
+    "featured": false,
+    "isNewArrival": true,
+    "isPopular": false,
+    "collectionTag": "New Collection",
+    "notes": "Imported from uploaded PDF page 88 (original file ac-temp-140.jpg).",
+    "sourcePage": 88,
+    "needsReview": true
+  },
+  {
+    "id": "ac-temp-138",
+    "sku": "AC-TEMP-138",
+    "name": "Giorgio Armani Sì Passione",
+    "categoryId": "perfumes",
+    "images": [
+      "/assets/products/ac-temp-141.jpg"
+    ],
+    "description": "Glossy red bottle with matching red box.",
+    "priceAed": null,
+    "stockQuantity": null,
+    "availability": "pending_review",
+    "status": "draft",
+    "featured": false,
+    "isNewArrival": true,
+    "isPopular": false,
+    "collectionTag": "New Collection",
+    "notes": "Imported from uploaded PDF page 89 (original file ac-temp-141.jpg).",
+    "sourcePage": 89,
+    "needsReview": true
+  },
+  {
+    "id": "ac-temp-139",
+    "sku": "AC-TEMP-139",
+    "name": "Parfums de Marly Layton",
+    "categoryId": "perfumes",
+    "images": [
+      "/assets/products/ac-temp-142.jpg"
+    ],
+    "description": "Navy matte bottle with matching gift box.",
+    "priceAed": null,
+    "stockQuantity": null,
+    "availability": "pending_review",
+    "status": "draft",
+    "featured": false,
+    "isNewArrival": true,
+    "isPopular": false,
+    "collectionTag": "New Collection",
+    "notes": "Imported from uploaded PDF page 90 (original file ac-temp-142.jpg).",
+    "sourcePage": 90,
+    "needsReview": true
+  },
+  {
+    "id": "ac-temp-140",
+    "sku": "AC-TEMP-140",
+    "name": "Ivory Crescent Nylon Crossbody Bag",
+    "categoryId": "hand-bags",
+    "images": [
+      "/assets/products/ac-temp-143.jpg"
+    ],
+    "description": "Minimal light ivory curved nylon sling bag.",
+    "priceAed": null,
+    "stockQuantity": null,
+    "availability": "pending_review",
+    "status": "draft",
+    "featured": false,
+    "isNewArrival": true,
+    "isPopular": false,
+    "collectionTag": "New Collection",
+    "notes": "Imported from uploaded PDF page 91 (original file ac-temp-143.jpg).",
+    "sourcePage": 91,
+    "needsReview": true
+  },
+  {
+    "id": "ac-temp-141",
+    "sku": "AC-TEMP-141",
+    "name": "Gucci Brown Horsebit Saddle Bag",
+    "categoryId": "hand-bags",
+    "images": [
+      "/assets/products/ac-temp-144.jpg"
+    ],
+    "description": "Brown leather flap bag, gold bit clasp.",
+    "priceAed": null,
+    "stockQuantity": null,
+    "availability": "pending_review",
+    "status": "draft",
+    "featured": false,
+    "isNewArrival": true,
+    "isPopular": false,
+    "collectionTag": "New Collection",
+    "notes": "Imported from uploaded PDF page 92 (original file ac-temp-144.jpg).",
+    "sourcePage": 92,
+    "needsReview": true
+  },
+  {
+    "id": "ac-temp-142",
+    "sku": "AC-TEMP-142",
+    "name": "Alo Black Mesh Duffel Bag",
+    "categoryId": "hand-bags",
+    "images": [
+      "/assets/products/ac-temp-145.jpg"
+    ],
+    "description": "Black sheer mesh gym duffel, white logo.",
+    "priceAed": null,
+    "stockQuantity": null,
+    "availability": "pending_review",
+    "status": "draft",
+    "featured": false,
+    "isNewArrival": true,
+    "isPopular": false,
+    "collectionTag": "New Collection",
+    "notes": "Imported from uploaded PDF page 93 (original file ac-temp-145.jpg).",
+    "sourcePage": 93,
+    "needsReview": true
+  },
+  {
+    "id": "ac-temp-143",
+    "sku": "AC-TEMP-143",
+    "name": "Michael Kors Blush Dome Crossbody",
+    "categoryId": "hand-bags",
+    "images": [
+      "/assets/products/ac-temp-146.jpg"
+    ],
+    "description": "Soft blush monogram dome bag, chain strap.",
+    "priceAed": null,
+    "stockQuantity": null,
+    "availability": "pending_review",
+    "status": "draft",
+    "featured": false,
+    "isNewArrival": true,
+    "isPopular": false,
+    "collectionTag": "New Collection",
+    "notes": "Imported from uploaded PDF page 94 (original file ac-temp-146.jpg).",
+    "sourcePage": 94,
+    "needsReview": true
+  },
+  {
+    "id": "ac-temp-144",
+    "sku": "AC-TEMP-144",
+    "name": "Gucci Ivory Pearl Flap Bag",
+    "categoryId": "hand-bags",
+    "images": [
+      "/assets/products/ac-temp-147.jpg"
+    ],
+    "description": "Ivory shoulder bag with gold clasp logo.",
+    "priceAed": null,
+    "stockQuantity": null,
+    "availability": "pending_review",
+    "status": "draft",
+    "featured": false,
+    "isNewArrival": true,
+    "isPopular": false,
+    "collectionTag": "New Collection",
+    "notes": "Imported from uploaded PDF page 95 (original file ac-temp-147.jpg).",
+    "sourcePage": 95,
+    "needsReview": true
+  },
+  {
+    "id": "ac-temp-145",
+    "sku": "AC-TEMP-145",
+    "name": "Louis Vuitton Black Bucket Bag",
+    "categoryId": "hand-bags",
+    "images": [
+      "/assets/products/ac-temp-148.jpg"
+    ],
+    "description": "Black embossed bucket bag, gold drawstring.",
+    "priceAed": null,
+    "stockQuantity": null,
+    "availability": "pending_review",
+    "status": "draft",
+    "featured": false,
+    "isNewArrival": true,
+    "isPopular": false,
+    "collectionTag": "New Collection",
+    "notes": "Imported from uploaded PDF page 96 (original file ac-temp-148.jpg).",
+    "sourcePage": 96,
+    "needsReview": true
+  },
+  {
+    "id": "ac-temp-146",
+    "sku": "AC-TEMP-146",
+    "name": "Clinique Happy for Men",
+    "categoryId": "perfumes",
+    "images": [
+      "/assets/products/ac-temp-149.jpg"
+    ],
+    "description": "Bright orange bottle with matching box.",
+    "priceAed": null,
+    "stockQuantity": null,
+    "availability": "pending_review",
+    "status": "draft",
+    "featured": false,
+    "isNewArrival": true,
+    "isPopular": false,
+    "collectionTag": "New Collection",
+    "notes": "Imported from uploaded PDF page 97 (original file ac-temp-149.jpg).",
+    "sourcePage": 97,
+    "needsReview": true
+  },
+  {
+    "id": "ac-temp-147",
+    "sku": "AC-TEMP-147",
+    "name": "Giorgio Armani Acqua di Giò",
+    "categoryId": "perfumes",
+    "images": [
+      "/assets/products/ac-temp-150.jpg"
+    ],
+    "description": "Frosted clear bottle, fresh aquatic scent.",
+    "priceAed": null,
+    "stockQuantity": null,
+    "availability": "pending_review",
+    "status": "draft",
+    "featured": false,
+    "isNewArrival": true,
+    "isPopular": false,
+    "collectionTag": "New Collection",
+    "notes": "Imported from uploaded PDF page 101 (original file ac-temp-150.jpg).",
+    "sourcePage": 101,
+    "needsReview": true
+  },
+  {
+    "id": "ac-temp-148",
+    "sku": "AC-TEMP-148",
+    "name": "Miss Dior Blooming Bouquet",
+    "categoryId": "perfumes",
+    "images": [
+      "/assets/products/ac-temp-151.jpg"
+    ],
+    "description": "Pink glass bottle with silver bow cap.",
+    "priceAed": null,
+    "stockQuantity": null,
+    "availability": "pending_review",
+    "status": "draft",
+    "featured": false,
+    "isNewArrival": true,
+    "isPopular": false,
+    "collectionTag": "New Collection",
+    "notes": "Imported from uploaded PDF page 102 (original file ac-temp-151.jpg).",
+    "sourcePage": 102,
+    "needsReview": true
+  },
+  {
+    "id": "ac-temp-149",
+    "sku": "AC-TEMP-149",
+    "name": "Dior Fahrenheit Eau de Toilette",
+    "categoryId": "perfumes",
+    "images": [
+      "/assets/products/ac-temp-152.jpg"
+    ],
+    "description": "Warm amber gradient bottle with box.",
+    "priceAed": null,
+    "stockQuantity": null,
+    "availability": "pending_review",
+    "status": "draft",
+    "featured": false,
+    "isNewArrival": true,
+    "isPopular": false,
+    "collectionTag": "New Collection",
+    "notes": "Imported from uploaded PDF page 103 (original file ac-temp-152.jpg).",
+    "sourcePage": 103,
+    "needsReview": true
+  },
+  {
+    "id": "ac-temp-150",
+    "sku": "AC-TEMP-150",
+    "name": "Paco Rabanne Olympéa",
+    "categoryId": "perfumes",
+    "images": [
+      "/assets/products/ac-temp-153.jpg"
+    ],
+    "description": "Winged round bottle with soft blush box.",
+    "priceAed": null,
+    "stockQuantity": null,
+    "availability": "pending_review",
+    "status": "draft",
+    "featured": false,
+    "isNewArrival": true,
+    "isPopular": false,
+    "collectionTag": "New Collection",
+    "notes": "Imported from uploaded PDF page 104 (original file ac-temp-153.jpg).",
+    "sourcePage": 104,
+    "needsReview": true
+  },
+  {
+    "id": "ac-temp-151",
+    "sku": "AC-TEMP-151",
+    "name": "Hugo Boss Hugo Just Different",
+    "categoryId": "perfumes",
+    "images": [
+      "/assets/products/ac-temp-154.jpg"
+    ],
+    "description": "Matte black flask bottle with dark box.",
+    "priceAed": null,
+    "stockQuantity": null,
+    "availability": "pending_review",
+    "status": "draft",
+    "featured": false,
+    "isNewArrival": true,
+    "isPopular": false,
+    "collectionTag": "New Collection",
+    "notes": "Imported from uploaded PDF page 105 (original file ac-temp-154.jpg).",
+    "sourcePage": 105,
+    "needsReview": true
+  },
+  {
+    "id": "ac-temp-152",
+    "sku": "AC-TEMP-152",
+    "name": "Paco Rabanne Invictus Legend",
+    "categoryId": "perfumes",
+    "images": [
+      "/assets/products/ac-temp-155.jpg"
+    ],
+    "description": "Blue trophy glass bottle with matching box.",
+    "priceAed": null,
+    "stockQuantity": null,
+    "availability": "pending_review",
+    "status": "draft",
+    "featured": false,
+    "isNewArrival": true,
+    "isPopular": false,
+    "collectionTag": "New Collection",
+    "notes": "Imported from uploaded PDF page 106 (original file ac-temp-155.jpg).",
+    "sourcePage": 106,
+    "needsReview": true
+  },
+  {
+    "id": "ac-temp-153",
+    "sku": "AC-TEMP-153",
+    "name": "Chanel Bow Chain Bag Trio",
+    "categoryId": "hand-bags",
+    "images": [
+      "/assets/products/ac-temp-156.jpg"
+    ],
+    "description": "Quilted bow bags in white, black, red.",
+    "priceAed": null,
+    "stockQuantity": null,
+    "availability": "pending_review",
+    "status": "draft",
+    "featured": false,
+    "isNewArrival": true,
+    "isPopular": false,
+    "collectionTag": "New Collection",
+    "notes": "Imported from uploaded PDF page 107 (original file ac-temp-156.jpg).",
+    "sourcePage": 107,
+    "needsReview": true
+  },
+  {
+    "id": "ac-temp-154",
+    "sku": "AC-TEMP-154",
+    "name": "Gucci GG Web Boston Bag",
+    "categoryId": "hand-bags",
+    "images": [
+      "/assets/products/ac-temp-157.jpg"
+    ],
+    "description": "Brown monogram satchel with web stripe.",
+    "priceAed": null,
+    "stockQuantity": null,
+    "availability": "pending_review",
+    "status": "draft",
+    "featured": false,
+    "isNewArrival": true,
+    "isPopular": false,
+    "collectionTag": "New Collection",
+    "notes": "Imported from uploaded PDF page 108 (original file ac-temp-157.jpg).",
+    "sourcePage": 108,
+    "needsReview": true
+  },
+  {
+    "id": "ac-temp-155",
+    "sku": "AC-TEMP-155",
+    "name": "Louis Vuitton Mini Speedy Bag",
+    "categoryId": "hand-bags",
+    "images": [
+      "/assets/products/ac-temp-158.jpg"
+    ],
+    "description": "Dark grey mini duffel with strap and bag.",
+    "priceAed": null,
+    "stockQuantity": null,
+    "availability": "pending_review",
+    "status": "draft",
+    "featured": false,
+    "isNewArrival": true,
+    "isPopular": false,
+    "collectionTag": "New Collection",
+    "notes": "Imported from uploaded PDF page 110 (original file ac-temp-158.jpg).",
+    "sourcePage": 110,
+    "needsReview": true
+  },
+  {
+    "id": "ac-temp-156",
+    "sku": "AC-TEMP-156",
+    "name": "Longchamp Le Pliage Mini Bag",
+    "categoryId": "hand-bags",
+    "images": [
+      "/assets/products/ac-temp-159.jpg"
+    ],
+    "description": "Dark charcoal mini tote, mustard trim.",
+    "priceAed": null,
+    "stockQuantity": null,
+    "availability": "pending_review",
+    "status": "draft",
+    "featured": false,
+    "isNewArrival": true,
+    "isPopular": false,
+    "collectionTag": "New Collection",
+    "notes": "Imported from uploaded PDF page 111 (original file ac-temp-159.jpg).",
+    "sourcePage": 111,
+    "needsReview": true
+  },
+  {
+    "id": "ac-temp-157",
+    "sku": "AC-TEMP-157",
+    "name": "Louis Vuitton Black Multicolor Bag",
+    "categoryId": "hand-bags",
+    "images": [
+      "/assets/products/ac-temp-160.jpg"
+    ],
+    "description": "Black crossbody bag, colorful logo print.",
+    "priceAed": null,
+    "stockQuantity": null,
+    "availability": "pending_review",
+    "status": "draft",
+    "featured": false,
+    "isNewArrival": true,
+    "isPopular": false,
+    "collectionTag": "New Collection",
+    "notes": "Imported from uploaded PDF page 112 (original file ac-temp-160.jpg).",
+    "sourcePage": 112,
+    "needsReview": true
+  },
+  {
+    "id": "ac-temp-158",
+    "sku": "AC-TEMP-158",
+    "name": "Louis Vuitton White Multicolor Bag",
+    "categoryId": "hand-bags",
+    "images": [
+      "/assets/products/ac-temp-161.jpg"
+    ],
+    "description": "Cream crossbody bag, colorful logo print.",
+    "priceAed": null,
+    "stockQuantity": null,
+    "availability": "pending_review",
+    "status": "draft",
+    "featured": false,
+    "isNewArrival": true,
+    "isPopular": false,
+    "collectionTag": "New Collection",
+    "notes": "Imported from uploaded PDF page 113 (original file ac-temp-161.jpg).",
+    "sourcePage": 113,
+    "needsReview": true
+  },
+  {
+    "id": "ac-temp-159",
+    "sku": "AC-TEMP-159",
+    "name": "Tom Ford Black Orchid",
+    "categoryId": "perfumes",
+    "images": [
+      "/assets/products/ac-temp-162.jpg"
+    ],
+    "description": "Black ribbed bottle with gold gift box.",
+    "priceAed": null,
+    "stockQuantity": null,
+    "availability": "pending_review",
+    "status": "draft",
+    "featured": false,
+    "isNewArrival": true,
+    "isPopular": false,
+    "collectionTag": "New Collection",
+    "notes": "Imported from uploaded PDF page 114 (original file ac-temp-162.jpg).",
+    "sourcePage": 114,
+    "needsReview": true
+  },
+  {
+    "id": "ac-temp-160",
+    "sku": "AC-TEMP-160",
+    "name": "Dolce & Gabbana The One for Men",
+    "categoryId": "perfumes",
+    "images": [
+      "/assets/products/ac-temp-163.jpg"
+    ],
+    "description": "Amber glass bottle with dark gift box.",
+    "priceAed": null,
+    "stockQuantity": null,
+    "availability": "pending_review",
+    "status": "draft",
+    "featured": false,
+    "isNewArrival": true,
+    "isPopular": false,
+    "collectionTag": "New Collection",
+    "notes": "Imported from uploaded PDF page 115 (original file ac-temp-163.jpg).",
+    "sourcePage": 115,
+    "needsReview": true
+  },
+  {
+    "id": "ac-temp-161",
+    "sku": "AC-TEMP-161",
+    "name": "Miu Miu Gold Mini Camera Bag",
+    "categoryId": "hand-bags",
+    "images": [
+      "/assets/products/ac-temp-164.jpg"
+    ],
+    "description": "Gold zip vanity bag with strap and pouch.",
+    "priceAed": null,
+    "stockQuantity": null,
+    "availability": "pending_review",
+    "status": "draft",
+    "featured": false,
+    "isNewArrival": true,
+    "isPopular": false,
+    "collectionTag": "New Collection",
+    "notes": "Imported from uploaded PDF page 117 (original file ac-temp-164.jpg).",
+    "sourcePage": 117,
+    "needsReview": true
+  },
+  {
+    "id": "ac-temp-162",
+    "sku": "AC-TEMP-162",
+    "name": "Louis Vuitton Neverfull Ebene Tote",
+    "categoryId": "hand-bags",
+    "images": [
+      "/assets/products/ac-temp-165.jpg"
+    ],
+    "description": "Brown checkered tote with matching pouch.",
+    "priceAed": null,
+    "stockQuantity": null,
+    "availability": "pending_review",
+    "status": "draft",
+    "featured": false,
+    "isNewArrival": true,
+    "isPopular": false,
+    "collectionTag": "New Collection",
+    "notes": "Imported from uploaded PDF page 118 (original file ac-temp-165.jpg).",
+    "sourcePage": 118,
+    "needsReview": true
+  },
+  {
+    "id": "ac-temp-163",
+    "sku": "AC-TEMP-163",
+    "name": "Guess Beige Monogram Mini Tote",
+    "categoryId": "hand-bags",
+    "images": [
+      "/assets/products/ac-temp-166.jpg"
+    ],
+    "description": "Beige logo mini tote with cream handles.",
+    "priceAed": null,
+    "stockQuantity": null,
+    "availability": "pending_review",
+    "status": "draft",
+    "featured": false,
+    "isNewArrival": true,
+    "isPopular": false,
+    "collectionTag": "New Collection",
+    "notes": "Imported from uploaded PDF page 119 (original file ac-temp-166.jpg).",
+    "sourcePage": 119,
+    "needsReview": true
+  },
+  {
+    "id": "ac-temp-164",
+    "sku": "AC-TEMP-164",
+    "name": "Louis Vuitton Navy OnTheGo Tote",
+    "categoryId": "hand-bags",
+    "images": [
+      "/assets/products/ac-temp-167.jpg"
+    ],
+    "description": "Deep navy embossed square tote with strap.",
+    "priceAed": null,
+    "stockQuantity": null,
+    "availability": "pending_review",
+    "status": "draft",
+    "featured": false,
+    "isNewArrival": true,
+    "isPopular": false,
+    "collectionTag": "New Collection",
+    "notes": "Imported from uploaded PDF page 121 (original file ac-temp-167.jpg).",
+    "sourcePage": 121,
+    "needsReview": true
+  },
+  {
+    "id": "ac-temp-165",
+    "sku": "AC-TEMP-165",
+    "name": "YSL Pink Quilted Tote Bag",
+    "categoryId": "hand-bags",
+    "images": [
+      "/assets/products/ac-temp-168.jpg"
+    ],
+    "description": "Blush pink quilted tote with zip pouch.",
+    "priceAed": null,
+    "stockQuantity": null,
+    "availability": "pending_review",
+    "status": "draft",
+    "featured": false,
+    "isNewArrival": true,
+    "isPopular": false,
+    "collectionTag": "New Collection",
+    "notes": "Imported from uploaded PDF page 122 (original file ac-temp-168.jpg).",
+    "sourcePage": 122,
     "needsReview": true
   }
 ];

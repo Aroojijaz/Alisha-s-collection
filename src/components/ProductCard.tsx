@@ -133,7 +133,7 @@ export function ProductCard({
             <button
               type="button"
               onClick={() => onAddToCart(product)}
-              className="w-full inline-flex items-center justify-center gap-1.5 py-2.5 px-3 text-[11px] font-medium tracking-[0.08em] uppercase border border-[#D4C5CB] bg-white text-ink hover:bg-charcoal hover:text-white hover:border-charcoal transition-colors cursor-pointer"
+              className="w-full inline-flex items-center justify-center gap-1.5 py-2.5 px-3 text-[11px] font-medium tracking-[0.08em] uppercase bg-rose-deep text-white hover:bg-[#7D5365] transition-colors cursor-pointer"
             >
               <Plus className="w-3.5 h-3.5" strokeWidth={1.8} />
               <span>Add to Bag</span>

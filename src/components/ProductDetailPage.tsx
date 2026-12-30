@@ -183,7 +183,7 @@ export function ProductDetailPage({
                 <button
                   type="button"
                   onClick={handleAdd}
-                  className="w-full inline-flex items-center justify-center gap-2 px-6 py-4 bg-charcoal text-white text-xs font-medium tracking-[0.14em] uppercase hover:bg-rose-deep transition-colors cursor-pointer"
+                  className="w-full inline-flex items-center justify-center gap-2 px-6 py-4 bg-rose-deep text-white text-xs font-medium tracking-[0.14em] uppercase hover:bg-[#7D5365] transition-colors cursor-pointer"
                 >
                   {addedFeedback ? (
                     <>
